@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="LlamaControlCenter.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <TopLine Value="24"/>
+        <CursorPos X="40" Y="63"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmMain"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="177"/>
+        <CursorPos X="15" Y="200"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\utils\uansiparser.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="95"/>
+        <CursorPos X="5" Y="416"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\utils\uformatting.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="4"/>
+        <CursorPos X="5" Y="214"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\utils\ujsonhelper.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="19"/>
+        <TopLine Value="327"/>
+        <CursorPos X="5" Y="352"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\utils\ulogger.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="21"/>
+        <TopLine Value="275"/>
+        <CursorPos X="5" Y="300"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\utils\upromptformatter.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="23"/>
+        <TopLine Value="437"/>
+        <CursorPos X="5" Y="462"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\types\uchattypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="100"/>
+        <CursorPos X="5" Y="306"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\types\uconfigtypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="14"/>
+        <CursorPos X="5" Y="322"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\types\ugguftypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="16"/>
+        <TopLine Value="289"/>
+        <CursorPos X="5" Y="314"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\network\uhfclient.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <WindowIndex Value="-1"/>
+        <TopLine Value="-1"/>
+        <CursorPos X="-1" Y="-1"/>
+        <UsageCount Value="41"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\network\uhttpdownloader.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="18"/>
+        <TopLine Value="410"/>
+        <CursorPos X="5" Y="434"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\network\uopenaiserializer.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <WindowIndex Value="-1"/>
+        <TopLine Value="-1"/>
+        <CursorPos X="-1" Y="-1"/>
+        <UsageCount Value="41"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\network\usseclient.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="26"/>
+        <TopLine Value="353"/>
+        <CursorPos X="5" Y="437"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmbenchmark.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmBenchmark"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="18"/>
+        <CursorPos X="15" Y="252"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmdownloader.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmDownloader"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="7"/>
+        <TopLine Value="580"/>
+        <CursorPos X="5" Y="610"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmmodelhub.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmModelHub"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="9"/>
+        <CursorPos X="5" Y="659"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmplayground.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmPlayground"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="544"/>
+        <CursorPos X="5" Y="574"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmquantize.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmQuantize"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="11"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmservercontrol.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmServerControl"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="12"/>
+        <TopLine Value="263"/>
+        <CursorPos X="3" Y="112"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmsettings.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmSettings"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="13"/>
+        <TopLine Value="487"/>
+        <CursorPos X="5" Y="517"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uggufparser.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="15"/>
+        <TopLine Value="375"/>
+        <CursorPos X="5" Y="399"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uhardwareinfo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="17"/>
+        <TopLine Value="553"/>
+        <CursorPos X="5" Y="577"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\ullamaprocess.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="20"/>
+        <TopLine Value="521"/>
+        <CursorPos X="5" Y="543"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uprofilemanager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="22"/>
+        <TopLine Value="477"/>
+        <CursorPos X="5" Y="501"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uslotmonitor.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="24"/>
+        <TopLine Value="445"/>
+        <CursorPos X="5" Y="469"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\usmoothbutton.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="25"/>
+        <TopLine Value="50"/>
+        <CursorPos X="28" Y="63"/>
+        <UsageCount Value="37"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmsplash.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="14"/>
+        <TopLine Value="17"/>
+        <CursorPos X="41" Y="104"/>
+        <UsageCount Value="34"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmabout.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmAbout"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="20"/>
+        <CursorPos X="5" Y="50"/>
+        <UsageCount Value="25"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="D:\LazarusIDE\fpcsrc\rtl\win\wininc\struct.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1463"/>
+        <CursorPos X="86" Y="1469"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="D:\LazarusIDE\fpcsrc\rtl\objpas\sysutils\osutilsh.inc"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="11" Y="31"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmsettings.lfm"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="645"/>
+        <CursorPos X="4" Y="668"/>
+        <UsageCount Value="14"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\forms\ufrmabout.lfm"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="46"/>
+        <CursorPos X="4" Y="69"/>
+        <UsageCount Value="10"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="519" Column="3" TopLine="517"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="518" Column="3" TopLine="516"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="517" Column="3" TopLine="515"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="516" Column="3" TopLine="514"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="515" Column="3" TopLine="513"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="514" Column="3" TopLine="512"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="513" Column="3" TopLine="511"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="512" Column="3" TopLine="510"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="511" Column="3" TopLine="509"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="510" Column="3" TopLine="508"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="509" Column="3" TopLine="507"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="508" Column="3" TopLine="506"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="507" Column="3" TopLine="505"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="506" Column="3" TopLine="504"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="505" Column="3" TopLine="503"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="504" Column="3" TopLine="502"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="503" Column="3" TopLine="501"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="502" Column="3" TopLine="500"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="501" Column="3" TopLine="499"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="500" Column="3" TopLine="498"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="499" Column="3" TopLine="497"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="500" Column="3" TopLine="498"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="501" Column="3" TopLine="499"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="533" Column="3" TopLine="531"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="534" Column="3" TopLine="532"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="359" TopLine="337"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="366" TopLine="344"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="219" Column="15" TopLine="216"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="576" Column="3" TopLine="574"/>
+      </Position>
+      <Position>
+        <Filename Value="src\forms\ufrmmain.pas"/>
+        <Caret Line="362" Column="18" TopLine="347"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
